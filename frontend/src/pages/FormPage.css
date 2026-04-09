@@ -1,0 +1,73 @@
+.form-page {
+  padding: 48px 0 80px;
+}
+
+.form-page-inner {
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.form-page-header {
+  margin-bottom: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--text-muted);
+  text-decoration: none;
+  font-size: 0.85rem;
+  font-weight: 500;
+  transition: color var(--transition);
+  width: fit-content;
+}
+
+.back-link:hover {
+  color: var(--text-primary);
+}
+
+.form-page-title-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form-page-title {
+  font-size: 2rem;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  color: var(--text-primary);
+}
+
+.form-page-subtitle {
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.form-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-xl);
+  padding: 32px;
+}
+
+.form-loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 48px;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+@media (max-width: 600px) {
+  .form-card {
+    padding: 20px;
+  }
+}
